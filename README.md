@@ -1,6 +1,6 @@
 # הפטיש והפעמון · The Hammer and the Bell
 
-An original ten-chapter 3D story adventure in Hebrew. Play: https://turboroad.github.io/hammer-and-bell/
+An original ten-chapter 3D story adventure in Hebrew and English. Play: https://turboroad.github.io/hammer-and-bell/
 
 Part 2 is coming soon.
 
