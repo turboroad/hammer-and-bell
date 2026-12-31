@@ -32,6 +32,7 @@
 let k=0;try{k=+localStorage.getItem("bellch")||0}catch(e){}
 const F={"1":["d0.js","d2_3_1.js","d1_2_3.js","d1_7_8.js"],"2":["d0.js","d2.js","d2_3_1.js","d2_3_4_5_6_7_8_9_10.js","d1_2_3.js"],"3":["d0.js","d3.js","d2_3_1.js","d2_3_4_5_6_7_8_9_10.js","d1_2_3.js"],"4":["d0.js","d4.js","d4_5_6_7_8_9_10.js","d2_3_4_5_6_7_8_9_10.js"],"5":["d0.js","d5.js","d4_5_6_7_8_9_10.js","d2_3_4_5_6_7_8_9_10.js"],"6":["d0.js","d6.js","d4_5_6_7_8_9_10.js","d2_3_4_5_6_7_8_9_10.js"],"7":["d0.js","d7.js","d4_5_6_7_8_9_10.js","d2_3_4_5_6_7_8_9_10.js","d1_7_8.js"],"8":["d0.js","d8.js","d4_5_6_7_8_9_10.js","d2_3_4_5_6_7_8_9_10.js","d1_7_8.js"],"9":["d0.js","d9.js","d4_5_6_7_8_9_10.js","d2_3_4_5_6_7_8_9_10.js"],"10":["d0.js","d10.js","d4_5_6_7_8_9_10.js","d2_3_4_5_6_7_8_9_10.js"]},N=Object.keys(F).map(Number),n=N.find(n=>n===+location.hash.slice(1))||N.find(n=>n===k)||1;
 const load=f=>new Promise((r,j)=>{const s=document.createElement("script");s.src=f;s.onload=r;s.onerror=()=>j(new Error(f));document.head.append(s)});
+{const g=document.createElement("canvas").getContext("webgl2",{failIfMajorPerformanceCaveat:true});if(g)g.getExtension("WEBGL_lose_context")?.loseContext();else{const b=document.getElementById("new"),o=b.textContent;b.textContent="טעינת המשחק";await new Promise(r=>b.addEventListener("click",r,{once:true}));b.textContent="טוען...";b.disabled=true;window.__late=()=>{b.textContent=o;b.disabled=false}}}
 await Promise.all(F[n].map(f=>load("./data/"+f+"?v=e3f7b4dea0")));
-await import("./lib/main.js?v=e3f7b4dea0");
+await import("./lib/main.js?v=e3f7b4dea0");window.__late?.();
 </script></body></html>
